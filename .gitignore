@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Секреты и ключи
+.env
+.env.*
+service_account.json
+google_service_account.json
+*credentials*.json
+
+# Chroma / кеш RAG
+chroma_db/
+rag_cache.db
+*.sqlite3
+
+# Отладка / локальные данные
+catalog_last.json
+data/
+*.zip
+
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
